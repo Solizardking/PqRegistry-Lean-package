@@ -1,0 +1,6 @@
+name = "PqRegistry"
+version = "0.1.0"
+defaultTargets = ["PqRegistry"]
+
+[[lean_lib]]
+name = "PqRegistry"
